@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Loud Meme Sounds</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="meme-of-the-day.html">Meme of the Day</a>
+        <a href="random-text.html">Random Text</a>
+        <a href="loud-sounds.html">Loud Sounds</a>
+    </nav>
+
+    <h1>Click for LOUD memes 🔊</h1>
+    <p style="margin-top:10px;">(Use headphones at your own risk)</p>
+    <div style="margin-top:20px;">
+        <button class="primary" onclick="playSound('https://www.myinstants.com/media/sounds/vine-boom.mp3')">Vine Boom</button>
+        <button class="primary" onclick="playSound('https://www.myinstants.com/media/sounds/airhorn.mp3')">Airhorn</button>
+        <button class="primary" onclick="playSound('https://www.myinstants.com/media/sounds/cartoon-whip.mp3')">Whip</button>
+    </div>
+
+    <script>
+        function playSound(url) {
+            const audio = new Audio(url);
+            audio.play().catch(e => console.warn('Audio playback failed:', e));
+        }
+    </script>
+</body>
+</html>

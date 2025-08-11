@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Random Funny Text</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="meme-of-the-day.html">Meme of the Day</a>
+        <a href="random-text.html">Random Text</a>
+        <a href="loud-sounds.html">Loud Sounds</a>
+    </nav>
+
+    <h1>Random Internet Nonsense 🤪</h1>
+    <p id="funny-text" style="font-size:20px; margin-top:20px;">Click the button for chaos</p>
+    <button class="primary" onclick="generateText()">Generate</button>
+
+    <script>
+        const funnyLines = [
+            "Bananas don’t have Wi-Fi but they are still appealing 🍌",
+            "My cat knows more HTML than me 🐱",
+            "404: Joke not found 🚫",
+            "I put the 'pro' in procrastinate 😏",
+            "If life gives you lemons, throw them at people 🍋",
+            "Error 418: I'm a teapot — but a very funny one ☕️"
+        ];
+        function generateText() {
+            document.getElementById("funny-text").innerText =
+                funnyLines[Math.floor(Math.random() * funnyLines.length)];
+        }
+    </script>
+</body>
+</html>

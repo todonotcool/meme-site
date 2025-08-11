@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Meme of the Day</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="meme-of-the-day.html">Meme of the Day</a>
+        <a href="random-text.html">Random Text</a>
+        <a href="loud-sounds.html">Loud Sounds</a>
+    </nav>
+
+    <h1>Meme of the Day 😂</h1>
+    <div style="margin-top:20px;">
+        <img id="meme" src="" alt="Daily Meme" style="max-width:600px; border:5px solid white; border-radius:12px;">
+    </div>
+    <p id="memeCaption" style="margin-top:10px; font-weight:bold;"></p>
+
+    <script>
+        const dailyMemes = [
+            { src: "https://i.imgflip.com/4/4t0m5.jpg", caption: "Distracted Boyfriend" },
+            { src: "https://i.imgflip.com/1bij.jpg", caption: "One Does Not Simply" },
+            { src: "https://i.imgflip.com/26am.jpg", caption: "Grumpy Cat" },
+            { src: "https://i.imgflip.com/30b1gx.jpg", caption: "Mocking Spongebob" }
+        ];
+        const todayIndex = new Date().getDate() % dailyMemes.length;
+        document.getElementById('meme').src = dailyMemes[todayIndex].src;
+        document.getElementById('memeCaption').innerText = dailyMemes[todayIndex].caption;
+    </script>
+</body>
+</html>
